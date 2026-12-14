@@ -1,0 +1,5 @@
+harness_id,connector_id,name,cavity_count,cost_inr
+example_car_t5,C1,ECU,6,45.0
+example_car_t5,C2,Front,4,45.0
+example_car_t5,C3,Sensors,4,45.0
+example_car_t5,C4,Actuator,2,45.0

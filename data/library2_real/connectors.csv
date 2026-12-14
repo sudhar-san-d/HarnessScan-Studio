@@ -1,0 +1,12 @@
+"# Public sample data (prostep ivip ECAD WIKI, CC BY-SA 4.0). Test data, not a production design."
+harness_id,connector_id,name,cavity_count
+vw_beetle_battery_plus,C1,Battery Terminal,3
+vw_beetle_battery_plus,C2,Starter Solenoid,3
+vw_beetle_battery_plus,C3,Ignition & Fuse Box,2
+vw_beetle_generator,C1,Generator Dynamo,4
+vw_beetle_generator,C2,Voltage Regulator,4
+vw_beetle_generator,C3,Dash & Fuse Box,2
+vw_beetle_main_harness,C1,Fuse Box & Dash,8
+vw_beetle_main_harness,C2,Front Lighting & Horn,6
+vw_beetle_main_harness,C3,Engine Bay & Ignition,4
+vw_beetle_main_harness,C4,Rear Lighting & Fuel,4

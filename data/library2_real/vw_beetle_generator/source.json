@@ -1,0 +1,16 @@
+{
+  "harness_id": "vw_beetle_generator",
+  "file_name": "vw_beetle_generator.kbl",
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Public sample data (prostep ivip ECAD WIKI, CC BY-SA 4.0). Test data, not a production design.",
+  "conversion_warnings": [],
+  "unsupported_elements": [],
+  "report": {
+    "connectors": 3,
+    "wires": 8,
+    "nets": 4,
+    "splices": 1,
+    "pins": 10,
+    "unsupported_elements": 0
+  }
+}

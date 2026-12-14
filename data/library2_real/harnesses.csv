@@ -1,0 +1,5 @@
+"# Public sample data (prostep ivip ECAD WIKI, CC BY-SA 4.0). Test data, not a production design."
+harness_id,name,car,tier_label,description,is_simulated
+vw_beetle_battery_plus,VW-BTL-BATT-PLUS-1968,VW Old Beetle,Scannable (<=16p),VW Old Beetle Battery Plus & Starter Sub-Harness (KBL 2.4 public sample),true
+vw_beetle_generator,VW-BTL-GEN-1968,VW Old Beetle,Scannable (<=16p),VW Old Beetle Generator & Voltage Regulator Sub-Harness (KBL 2.4 public sample),true
+vw_beetle_main_harness,VW-BTL-MAIN-1968,VW Old Beetle,Analysis (>16p),"VW Old Beetle Main Body Harness - 22 pins, Analysis Mode (KBL 2.4 public sample)",true

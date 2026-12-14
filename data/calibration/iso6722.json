@@ -1,0 +1,14 @@
+{
+  "note": "values transcribed from a public preview of ISO 6722, verify against the standard",
+  "reference_temp_c": 20,
+  "unit": "mOhm/m",
+  "limits_mohm_per_m": {
+    "0.35": 54.4,
+    "0.5": 37.1,
+    "0.75": 24.7,
+    "1.0": 18.5,
+    "1.5": 12.7,
+    "2.5": 7.6,
+    "4.0": 4.71
+  }
+}

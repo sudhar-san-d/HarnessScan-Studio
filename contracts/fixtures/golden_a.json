@@ -1,0 +1,30 @@
+{
+  "id": "golden_a",
+  "name": "Golden Harness A",
+  "description": "Reference 16-pin harness: 4 connectors (6+4+4+2), 2 splices, 5 two-pin circuits, 7 nets.",
+  "connectors": [
+    { "id": "C1", "name": "C1 (ECU)", "pins": [0, 1, 2, 3, 4, 5], "cavity_count": 6 },
+    { "id": "C2", "name": "C2 (Front)", "pins": [6, 7, 8, 9], "cavity_count": 4 },
+    { "id": "C3", "name": "C3 (Sensors)", "pins": [10, 11, 12, 13], "cavity_count": 4 },
+    { "id": "C4", "name": "C4 (Actuator)", "pins": [14, 15], "cavity_count": 2 }
+  ],
+  "wires": [
+    { "id": "W1", "from_pin": 0, "to_pin": 6, "color": "Red", "color_hex": "#EF4444", "gauge_mm2": 1.5, "length_mm": 450, "circuit_name": "PWR_12V", "current_a": 12.0, "is_redundant": false },
+    { "id": "W2", "from_pin": 0, "to_pin": 10, "color": "Red", "color_hex": "#EF4444", "gauge_mm2": 1.5, "length_mm": 620, "circuit_name": "PWR_12V", "current_a": 12.0, "is_redundant": false },
+    { "id": "W3", "from_pin": 1, "to_pin": 7, "color": "Black", "color_hex": "#64748B", "gauge_mm2": 1.5, "length_mm": 480, "circuit_name": "GND", "current_a": 12.0, "is_redundant": false },
+    { "id": "W4", "from_pin": 1, "to_pin": 14, "color": "Black", "color_hex": "#64748B", "gauge_mm2": 1.5, "length_mm": 710, "circuit_name": "GND", "current_a": 12.0, "is_redundant": false },
+    { "id": "W5", "from_pin": 2, "to_pin": 8, "color": "Yellow", "color_hex": "#EAB308", "gauge_mm2": 0.5, "length_mm": 500, "circuit_name": "CAN_H", "current_a": 0.5, "is_redundant": false },
+    { "id": "W6", "from_pin": 3, "to_pin": 9, "color": "Green", "color_hex": "#22C55E", "gauge_mm2": 0.5, "length_mm": 500, "circuit_name": "CAN_L", "current_a": 0.5, "is_redundant": false },
+    { "id": "W7", "from_pin": 4, "to_pin": 11, "color": "Blue", "color_hex": "#3B82F6", "gauge_mm2": 0.35, "length_mm": 650, "circuit_name": "SIG_SPD", "current_a": 0.2, "is_redundant": false },
+    { "id": "W8", "from_pin": 5, "to_pin": 12, "color": "White", "color_hex": "#E2E8F0", "gauge_mm2": 0.35, "length_mm": 640, "circuit_name": "SIG_TEMP", "current_a": 0.2, "is_redundant": false },
+    { "id": "W9", "from_pin": 13, "to_pin": 15, "color": "Orange", "color_hex": "#F97316", "gauge_mm2": 0.75, "length_mm": 380, "circuit_name": "ACT_PWM", "current_a": 4.0, "is_redundant": false }
+  ],
+  "splices": [[0, 6, 10], [1, 7, 14]],
+  "pin_labels": {
+    "0": "C1.1", "1": "C1.2", "2": "C1.3", "3": "C1.4", "4": "C1.5", "5": "C1.6",
+    "6": "C2.1", "7": "C2.2", "8": "C2.3", "9": "C2.4",
+    "10": "C3.1", "11": "C3.2", "12": "C3.3", "13": "C3.4",
+    "14": "C4.1", "15": "C4.2"
+  },
+  "is_simulated": true
+}

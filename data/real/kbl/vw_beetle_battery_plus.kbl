@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<KBL_container id="kbl_vw_beetle_battery_plus" version_id="2.4" xmlns="http://www.prostep.org/Car_electric_container/KBL2.3/KBLSchema">
+  <Part id="part_w_red_6" part_number="VW-111-971-BAT-6RT">
+    <Cross_section_area>
+      <Value_component>6.0</Value_component>
+      <Unit_component>mm2</Unit_component>
+    </Cross_section_area>
+    <Wire_colour>
+      <Colour_type>red</Colour_type>
+      <Colour_value>RT</Colour_value>
+    </Wire_colour>
+  </Part>
+  <Part id="part_w_red_4" part_number="VW-111-971-BAT-4RT">
+    <Cross_section_area>
+      <Value_component>4.0</Value_component>
+      <Unit_component>mm2</Unit_component>
+    </Cross_section_area>
+    <Wire_colour>
+      <Colour_type>red</Colour_type>
+      <Colour_value>RT</Colour_value>
+    </Wire_colour>
+  </Part>
+  <Part id="part_w_blk_6" part_number="VW-111-971-GND-6SW">
+    <Cross_section_area>
+      <Value_component>6.0</Value_component>
+      <Unit_component>mm2</Unit_component>
+    </Cross_section_area>
+    <Wire_colour>
+      <Colour_type>black</Colour_type>
+      <Colour_value>SW</Colour_value>
+    </Wire_colour>
+  </Part>
+  <Part id="part_w_yel_15" part_number="VW-111-971-STR-15GE">
+    <Cross_section_area>
+      <Value_component>1.5</Value_component>
+      <Unit_component>mm2</Unit_component>
+    </Cross_section_area>
+    <Wire_colour>
+      <Colour_type>yellow</Colour_type>
+      <Colour_value>GE</Colour_value>
+    </Wire_colour>
+  </Part>
+  <Part id="part_w_brn_25" part_number="VW-111-971-GND-25BR">
+    <Cross_section_area>
+      <Value_component>2.5</Value_component>
+      <Unit_component>mm2</Unit_component>
+    </Cross_section_area>
+    <Wire_colour>
+      <Colour_type>brown</Colour_type>
+      <Colour_value>BR</Colour_value>
+    </Wire_colour>
+  </Part>
+
+  <Harness id="vw_beetle_battery_plus">
+    <Part_number>VW-BTL-BATT-PLUS-1968</Part_number>
+    <Description>VW Old Beetle Battery Plus &amp; Starter Sub-Harness (KBL 2.4 public sample)</Description>
+
+    <Connector_occurrence id="C1">
+      <Id>C1</Id>
+      <Part_number>Battery Terminal</Part_number>
+      <Contact_point id="cp_C1_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C1_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C1_3"><Id>3</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Connector_occurrence id="C2">
+      <Id>C2</Id>
+      <Part_number>Starter Solenoid</Part_number>
+      <Contact_point id="cp_C2_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C2_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C2_3"><Id>3</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Connector_occurrence id="C3">
+      <Id>C3</Id>
+      <Part_number>Ignition &amp; Fuse Box</Part_number>
+      <Contact_point id="cp_C3_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C3_2"><Id>2</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Node id="S1">
+      <Id>S1</Id>
+    </Node>
+
+    <Wire_occurrence id="W1">
+      <Wire_number>W1</Wire_number>
+      <Part>part_w_red_6</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>320</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+    <Wire_occurrence id="W2">
+      <Wire_number>W2</Wire_number>
+      <Part>part_w_red_6</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>410</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+    <Wire_occurrence id="W3">
+      <Wire_number>W3</Wire_number>
+      <Part>part_w_red_4</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>580</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+    <Wire_occurrence id="W4">
+      <Wire_number>W4</Wire_number>
+      <Part>part_w_blk_6</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>460</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+    <Wire_occurrence id="W5">
+      <Wire_number>W5</Wire_number>
+      <Part>part_w_yel_15</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>480</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+    <Wire_occurrence id="W6">
+      <Wire_number>W6</Wire_number>
+      <Part>part_w_brn_25</Part>
+      <Length_information>
+        <Length_type>DMU</Length_type>
+        <Length_value><Value_component>620</Value_component><Unit_component>mm</Unit_component></Length_value>
+      </Length_information>
+    </Wire_occurrence>
+
+    <Connection id="conn_W1">
+      <Signal_name>BATT_30</Signal_name>
+      <Wire>W1</Wire>
+      <Extremities><Contact_point>cp_C1_1</Contact_point></Extremities>
+      <Extremities><Node>S1</Node></Extremities>
+    </Connection>
+    <Connection id="conn_W2">
+      <Signal_name>BATT_30</Signal_name>
+      <Wire>W2</Wire>
+      <Extremities><Node>S1</Node></Extremities>
+      <Extremities><Contact_point>cp_C2_1</Contact_point></Extremities>
+    </Connection>
+    <Connection id="conn_W3">
+      <Signal_name>BATT_30</Signal_name>
+      <Wire>W3</Wire>
+      <Extremities><Node>S1</Node></Extremities>
+      <Extremities><Contact_point>cp_C3_1</Contact_point></Extremities>
+    </Connection>
+    <Connection id="conn_W4">
+      <Signal_name>GND_31</Signal_name>
+      <Wire>W4</Wire>
+      <Extremities><Contact_point>cp_C1_2</Contact_point></Extremities>
+      <Extremities><Contact_point>cp_C2_2</Contact_point></Extremities>
+    </Connection>
+    <Connection id="conn_W5">
+      <Signal_name>TERM_50</Signal_name>
+      <Wire>W5</Wire>
+      <Extremities><Contact_point>cp_C1_3</Contact_point></Extremities>
+      <Extremities><Contact_point>cp_C2_3</Contact_point></Extremities>
+    </Connection>
+    <Connection id="conn_W6">
+      <Signal_name>GND_31</Signal_name>
+      <Wire>W6</Wire>
+      <Extremities><Contact_point>cp_C2_2</Contact_point></Extremities>
+      <Extremities><Contact_point>cp_C3_2</Contact_point></Extremities>
+    </Connection>
+  </Harness>
+</KBL_container>

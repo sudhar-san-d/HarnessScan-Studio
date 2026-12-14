@@ -1,0 +1,16 @@
+{
+  "harness_id": "vw_beetle_battery_plus",
+  "file_name": "vw_beetle_battery_plus.kbl",
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Public sample data (prostep ivip ECAD WIKI, CC BY-SA 4.0). Test data, not a production design.",
+  "conversion_warnings": [],
+  "unsupported_elements": [],
+  "report": {
+    "connectors": 3,
+    "wires": 6,
+    "nets": 3,
+    "splices": 1,
+    "pins": 8,
+    "unsupported_elements": 0
+  }
+}

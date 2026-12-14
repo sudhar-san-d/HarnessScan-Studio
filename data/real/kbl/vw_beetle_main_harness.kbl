@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<KBL_container id="kbl_vw_beetle_main_harness" version_id="2.4" xmlns="http://www.prostep.org/Car_electric_container/KBL2.3/KBLSchema">
+  <Part id="part_m_red_40" part_number="VW-111-971-MAIN-40RT">
+    <Cross_section_area><Value_component>4.0</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>red</Colour_type><Colour_value>RT</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_red_25" part_number="VW-111-971-MAIN-25RT">
+    <Cross_section_area><Value_component>2.5</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>red</Colour_type><Colour_value>RT</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_brn_25" part_number="VW-111-971-MAIN-25BR">
+    <Cross_section_area><Value_component>2.5</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>brown</Colour_type><Colour_value>BR</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_yel_15" part_number="VW-111-971-MAIN-15GE">
+    <Cross_section_area><Value_component>1.5</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>yellow</Colour_type><Colour_value>GE</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_wht_15" part_number="VW-111-971-MAIN-15WS">
+    <Cross_section_area><Value_component>1.5</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>white</Colour_type><Colour_value>WS</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_org_10" part_number="VW-111-971-MAIN-10OR">
+    <Cross_section_area><Value_component>1.0</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>orange</Colour_type><Colour_value>OR</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_blk_15" part_number="VW-111-971-MAIN-15SW">
+    <Cross_section_area><Value_component>1.5</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>black</Colour_type><Colour_value>SW</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_grn_10" part_number="VW-111-971-MAIN-10GN">
+    <Cross_section_area><Value_component>1.0</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>green</Colour_type><Colour_value>GN</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_blu_10" part_number="VW-111-971-MAIN-10BL">
+    <Cross_section_area><Value_component>1.0</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>blue</Colour_type><Colour_value>BL</Colour_value></Wire_colour>
+  </Part>
+  <Part id="part_m_gry_10" part_number="VW-111-971-MAIN-10GR">
+    <Cross_section_area><Value_component>1.0</Value_component><Unit_component>mm2</Unit_component></Cross_section_area>
+    <Wire_colour><Colour_type>gray</Colour_type><Colour_value>GR</Colour_value></Wire_colour>
+  </Part>
+
+  <Harness id="vw_beetle_main_harness">
+    <Part_number>VW-BTL-MAIN-1968</Part_number>
+    <Description>VW Old Beetle Main Body Harness - 22 pins, Analysis Mode (KBL 2.4 public sample)</Description>
+
+    <Connector_occurrence id="C1">
+      <Id>C1</Id>
+      <Part_number>Fuse Box &amp; Dash</Part_number>
+      <Contact_point id="cp_C1_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C1_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C1_3"><Id>3</Id></Contact_point>
+      <Contact_point id="cp_C1_4"><Id>4</Id></Contact_point>
+      <Contact_point id="cp_C1_5"><Id>5</Id></Contact_point>
+      <Contact_point id="cp_C1_6"><Id>6</Id></Contact_point>
+      <Contact_point id="cp_C1_7"><Id>7</Id></Contact_point>
+      <Contact_point id="cp_C1_8"><Id>8</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Connector_occurrence id="C2">
+      <Id>C2</Id>
+      <Part_number>Front Lighting &amp; Horn</Part_number>
+      <Contact_point id="cp_C2_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C2_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C2_3"><Id>3</Id></Contact_point>
+      <Contact_point id="cp_C2_4"><Id>4</Id></Contact_point>
+      <Contact_point id="cp_C2_5"><Id>5</Id></Contact_point>
+      <Contact_point id="cp_C2_6"><Id>6</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Connector_occurrence id="C3">
+      <Id>C3</Id>
+      <Part_number>Engine Bay &amp; Ignition</Part_number>
+      <Contact_point id="cp_C3_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C3_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C3_3"><Id>3</Id></Contact_point>
+      <Contact_point id="cp_C3_4"><Id>4</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Connector_occurrence id="C4">
+      <Id>C4</Id>
+      <Part_number>Rear Lighting &amp; Fuel</Part_number>
+      <Contact_point id="cp_C4_1"><Id>1</Id></Contact_point>
+      <Contact_point id="cp_C4_2"><Id>2</Id></Contact_point>
+      <Contact_point id="cp_C4_3"><Id>3</Id></Contact_point>
+      <Contact_point id="cp_C4_4"><Id>4</Id></Contact_point>
+    </Connector_occurrence>
+
+    <Node id="S1"><Id>S1</Id></Node>
+    <Node id="S2"><Id>S2</Id></Node>
+
+    <Wire_occurrence id="W1"><Wire_number>W1</Wire_number><Part>part_m_red_40</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>300</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W2"><Wire_number>W2</Wire_number><Part>part_m_red_25</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>650</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W3"><Wire_number>W3</Wire_number><Part>part_m_red_25</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>820</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W4"><Wire_number>W4</Wire_number><Part>part_m_brn_25</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>280</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W5"><Wire_number>W5</Wire_number><Part>part_m_brn_25</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>610</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W6"><Wire_number>W6</Wire_number><Part>part_m_brn_25</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>1150</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W7"><Wire_number>W7</Wire_number><Part>part_m_yel_15</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>720</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W8"><Wire_number>W8</Wire_number><Part>part_m_wht_15</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>740</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W9"><Wire_number>W9</Wire_number><Part>part_m_org_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>710</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W10"><Wire_number>W10</Wire_number><Part>part_m_blk_15</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>680</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W11"><Wire_number>W11</Wire_number><Part>part_m_blk_15</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>920</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W12"><Wire_number>W12</Wire_number><Part>part_m_grn_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>940</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W13"><Wire_number>W13</Wire_number><Part>part_m_blu_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>540</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W14"><Wire_number>W14</Wire_number><Part>part_m_org_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>1240</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W15"><Wire_number>W15</Wire_number><Part>part_m_gry_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>1260</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+    <Wire_occurrence id="W16"><Wire_number>W16</Wire_number><Part>part_m_org_10</Part><Length_information><Length_type>DMU</Length_type><Length_value><Value_component>1320</Value_component><Unit_component>mm</Unit_component></Length_value></Length_information></Wire_occurrence>
+
+    <Connection id="conn_W1"><Signal_name>TERM_30</Signal_name><Wire>W1</Wire><Extremities><Contact_point>cp_C1_1</Contact_point></Extremities><Extremities><Node>S1</Node></Extremities></Connection>
+    <Connection id="conn_W2"><Signal_name>TERM_30</Signal_name><Wire>W2</Wire><Extremities><Node>S1</Node></Extremities><Extremities><Contact_point>cp_C2_1</Contact_point></Extremities></Connection>
+    <Connection id="conn_W3"><Signal_name>TERM_30</Signal_name><Wire>W3</Wire><Extremities><Node>S1</Node></Extremities><Extremities><Contact_point>cp_C3_1</Contact_point></Extremities></Connection>
+    <Connection id="conn_W4"><Signal_name>GND_31</Signal_name><Wire>W4</Wire><Extremities><Contact_point>cp_C1_2</Contact_point></Extremities><Extremities><Node>S2</Node></Extremities></Connection>
+    <Connection id="conn_W5"><Signal_name>GND_31</Signal_name><Wire>W5</Wire><Extremities><Node>S2</Node></Extremities><Extremities><Contact_point>cp_C2_2</Contact_point></Extremities></Connection>
+    <Connection id="conn_W6"><Signal_name>GND_31</Signal_name><Wire>W6</Wire><Extremities><Node>S2</Node></Extremities><Extremities><Contact_point>cp_C4_1</Contact_point></Extremities></Connection>
+    <Connection id="conn_W7"><Signal_name>LOW_BEAM</Signal_name><Wire>W7</Wire><Extremities><Contact_point>cp_C1_3</Contact_point></Extremities><Extremities><Contact_point>cp_C2_3</Contact_point></Extremities></Connection>
+    <Connection id="conn_W8"><Signal_name>HIGH_BEAM</Signal_name><Wire>W8</Wire><Extremities><Contact_point>cp_C1_4</Contact_point></Extremities><Extremities><Contact_point>cp_C2_4</Contact_point></Extremities></Connection>
+    <Connection id="conn_W9"><Signal_name>TURN_SIG_F</Signal_name><Wire>W9</Wire><Extremities><Contact_point>cp_C1_5</Contact_point></Extremities><Extremities><Contact_point>cp_C2_5</Contact_point></Extremities></Connection>
+    <Connection id="conn_W10"><Signal_name>HORN_15</Signal_name><Wire>W10</Wire><Extremities><Contact_point>cp_C1_6</Contact_point></Extremities><Extremities><Contact_point>cp_C2_6</Contact_point></Extremities></Connection>
+    <Connection id="conn_W11"><Signal_name>IGN_COIL_15</Signal_name><Wire>W11</Wire><Extremities><Contact_point>cp_C1_7</Contact_point></Extremities><Extremities><Contact_point>cp_C3_2</Contact_point></Extremities></Connection>
+    <Connection id="conn_W12"><Signal_name>OIL_PRESS</Signal_name><Wire>W12</Wire><Extremities><Contact_point>cp_C1_8</Contact_point></Extremities><Extremities><Contact_point>cp_C3_3</Contact_point></Extremities></Connection>
+    <Connection id="conn_W13"><Signal_name>FUEL_SEND</Signal_name><Wire>W13</Wire><Extremities><Contact_point>cp_C3_4</Contact_point></Extremities><Extremities><Contact_point>cp_C4_2</Contact_point></Extremities></Connection>
+    <Connection id="conn_W14"><Signal_name>TURN_SIG_R</Signal_name><Wire>W14</Wire><Extremities><Contact_point>cp_C1_5</Contact_point></Extremities><Extremities><Contact_point>cp_C4_3</Contact_point></Extremities></Connection>
+    <Connection id="conn_W15"><Signal_name>TAIL_LIGHT</Signal_name><Wire>W15</Wire><Extremities><Contact_point>cp_C1_3</Contact_point></Extremities><Extremities><Contact_point>cp_C4_4</Contact_point></Extremities></Connection>
+    <Connection id="conn_W16"><Signal_name>TURN_SIG_BRIDGE</Signal_name><Wire>W16</Wire><Extremities><Contact_point>cp_C2_5</Contact_point></Extremities><Extremities><Contact_point>cp_C4_3</Contact_point></Extremities></Connection>
+  </Harness>
+</KBL_container>

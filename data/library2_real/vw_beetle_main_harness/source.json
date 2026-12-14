@@ -1,0 +1,16 @@
+{
+  "harness_id": "vw_beetle_main_harness",
+  "file_name": "vw_beetle_main_harness.kbl",
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Public sample data (prostep ivip ECAD WIKI, CC BY-SA 4.0). Test data, not a production design.",
+  "conversion_warnings": [],
+  "unsupported_elements": [],
+  "report": {
+    "connectors": 4,
+    "wires": 16,
+    "nets": 9,
+    "splices": 2,
+    "pins": 22,
+    "unsupported_elements": 0
+  }
+}

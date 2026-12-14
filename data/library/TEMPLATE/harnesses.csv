@@ -1,0 +1,2 @@
+harness_id,car,model_year,tier_rank,tier_label,description,source,notes
+example_car_t5,Example Car,2026,5,T5 Best,Clean 7-net 4-connector template harness.,user_template,"Synthetic data, illustrative only, not OEM data."

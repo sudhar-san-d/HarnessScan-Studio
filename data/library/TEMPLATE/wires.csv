@@ -1,0 +1,12 @@
+harness_id,wire_id,from_node,to_node,color,gauge_mm2,length_mm,net_name,test_port_from,test_port_to
+example_car_t5,W1,C1.1,S1,Red,1.5,206,PWR_12V,P1,
+example_car_t5,W2,S1,C2.1,Red,1.5,258,PWR_12V,,P7
+example_car_t5,W3,S1,C3.1,Red,1.5,433,PWR_12V,,P11
+example_car_t5,W4,C1.2,S2,Black,1.5,216,GND,P2,
+example_car_t5,W5,S2,C2.2,Black,1.5,278,GND,,P8
+example_car_t5,W6,S2,C4.1,Black,1.5,515,GND,,P15
+example_car_t5,W7,C1.3,C2.3,Yellow,0.5,515,CAN_H,P3,P9
+example_car_t5,W8,C1.4,C2.4,Green,0.5,515,CAN_L,P4,P10
+example_car_t5,W9,C1.5,C3.2,Blue,0.35,670,SIG_SPD,P5,P12
+example_car_t5,W10,C1.6,C3.3,White,0.35,659,SIG_TEMP,P6,P13
+example_car_t5,W11,C3.4,C4.2,Orange,0.75,391,ACT_PWM,P14,P16

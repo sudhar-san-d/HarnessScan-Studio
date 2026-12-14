@@ -1,0 +1,11 @@
+# Synthetic sample for demonstration
+harness_id,pair_from,pair_to,measured_ohm,measured_mass_g,measured_length_mm
+golden_a,0,6,0.0503,6.05,450
+golden_a,0,10,0.0523,8.33,620
+golden_a,1,7,0.0506,6.45,480
+golden_a,1,14,0.0533,9.54,710
+golden_a,2,8,0.0625,2.24,500
+golden_a,3,9,0.0627,2.24,500
+golden_a,4,11,0.0776,2.04,650
+golden_a,5,12,0.0771,2.01,640
+golden_a,13,15,0.0539,2.55,380
